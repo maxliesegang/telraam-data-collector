@@ -599,14 +599,14 @@
     {
       "date": "2026-11-28",
       "totals": {
-        "hours": 24,
-        "heavy": 1,
+        "hours": 5,
+        "heavy": 0,
         "car": 0,
         "bike": 0,
         "pedestrian": 0,
         "night": 0,
         "heavy_lft": 0,
-        "heavy_rgt": 1,
+        "heavy_rgt": 0,
         "car_lft": 0,
         "car_rgt": 0,
         "bike_lft": 0,
@@ -615,7 +615,7 @@
         "pedestrian_rgt": 0,
         "night_lft": 0,
         "night_rgt": 0,
-        "uptime_avg": 0.9994444444291668
+        "uptime_avg": 0.99927777778
       }
     },
     {
@@ -643,12 +643,12 @@
     {
       "date": "2026-11-30",
       "totals": {
-        "hours": 10,
+        "hours": 24,
         "heavy": 0,
         "car": 0,
         "bike": 0,
         "pedestrian": 0,
-        "night": 0,
+        "night": 1.0250569476,
         "heavy_lft": 0,
         "heavy_rgt": 0,
         "car_lft": 0,
@@ -657,11 +657,11 @@
         "bike_rgt": 0,
         "pedestrian_lft": 0,
         "pedestrian_rgt": 0,
-        "night_lft": 0,
+        "night_lft": 1.0250569476,
         "night_rgt": 0,
-        "uptime_avg": 0.99974999998
+        "uptime_avg": 0.9992939814666668
       }
     }
   ],
-  "lastUpdated": "2026-11-30T11:11:19.411Z"
+  "lastUpdated": "2026-12-01T18:46:37.027Z"
 }
