@@ -24,20 +24,20 @@
     {
       "date": "2026-12-02",
       "totals": {
-        "hours": 24,
-        "heavy": 143.7768385398,
-        "car": 774.4492978101,
-        "bike": 756.4740732745,
-        "pedestrian": 112.20820456059998,
-        "heavy_lft": 96.73850315530001,
-        "heavy_rgt": 47.0383353845,
-        "car_lft": 544.7368746847999,
-        "car_rgt": 229.7124231253,
-        "bike_lft": 516.5325810601,
-        "bike_rgt": 239.94149221439997,
-        "pedestrian_lft": 62.6507094327,
-        "pedestrian_rgt": 49.5574951279,
-        "uptime_avg": 0.2608796296333333
+        "hours": 13,
+        "heavy": 47.096956257900004,
+        "car": 303.4428767649,
+        "bike": 367.53679119820004,
+        "pedestrian": 55.2866022691,
+        "heavy_lft": 31.0511118263,
+        "heavy_rgt": 16.0458444315,
+        "car_lft": 229.46824939340001,
+        "car_rgt": 73.97462737149999,
+        "bike_lft": 287.4412576953,
+        "bike_rgt": 80.0955335029,
+        "pedestrian_lft": 44.6002212801,
+        "pedestrian_rgt": 10.686380989,
+        "uptime_avg": 0.2570512820538461
       }
     },
     {
@@ -62,22 +62,41 @@
     {
       "date": "2026-12-04",
       "totals": {
-        "hours": 2,
-        "heavy": 0,
-        "car": 0,
-        "bike": 0,
-        "pedestrian": 0,
-        "heavy_lft": 0,
-        "heavy_rgt": 0,
-        "car_lft": 0,
-        "car_rgt": 0,
-        "bike_lft": 0,
-        "bike_rgt": 0,
-        "pedestrian_lft": 0,
-        "pedestrian_rgt": 0,
-        "uptime_avg": 0
+        "hours": 24,
+        "heavy": 86.0757035812,
+        "car": 685.1944270627,
+        "bike": 466.9676409222,
+        "pedestrian": 39.3666738457,
+        "heavy_lft": 60.9027745506,
+        "heavy_rgt": 25.1729290305,
+        "car_lft": 517.4945804317,
+        "car_rgt": 167.69984663099996,
+        "bike_lft": 432.2727687621,
+        "bike_rgt": 34.69487216,
+        "pedestrian_lft": 34.174549752000004,
+        "pedestrian_rgt": 5.1921240937,
+        "uptime_avg": 0.27160879629583334
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "totals": {
+        "hours": 10,
+        "heavy": 41.3847890487,
+        "car": 320.3456454953,
+        "bike": 204.9639861907,
+        "pedestrian": 11.6867533197,
+        "heavy_lft": 23.339586087500003,
+        "heavy_rgt": 18.0452029614,
+        "car_lft": 166.8718982417,
+        "car_rgt": 153.4737472535,
+        "bike_lft": 180.10561077350002,
+        "bike_rgt": 24.8583754173,
+        "pedestrian_lft": 10.3434697376,
+        "pedestrian_rgt": 1.3432835821,
+        "uptime_avg": 0.22666666666
       }
     }
   ],
-  "lastUpdated": "2026-12-04T02:54:12.506Z"
+  "lastUpdated": "2026-12-05T10:17:36.973Z"
 }
