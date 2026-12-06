@@ -49,12 +49,12 @@
     {
       "date": "2026-12-03",
       "totals": {
-        "hours": 24,
+        "hours": 14,
         "heavy": 0,
         "car": 0,
         "bike": 0,
         "pedestrian": 0,
-        "night": 1,
+        "night": 0,
         "heavy_lft": 0,
         "heavy_rgt": 0,
         "car_lft": 0,
@@ -63,9 +63,9 @@
         "bike_rgt": 0,
         "pedestrian_lft": 0,
         "pedestrian_rgt": 0,
-        "night_lft": 1,
+        "night_lft": 0,
         "night_rgt": 0,
-        "uptime_avg": 0.9994328703458336
+        "uptime_avg": 0.9994047618785716
       }
     },
     {
@@ -93,12 +93,34 @@
     {
       "date": "2026-12-05",
       "totals": {
-        "hours": 10,
+        "hours": 24,
         "heavy": 0,
         "car": 0,
         "bike": 0,
         "pedestrian": 0,
-        "night": 0,
+        "night": 1,
+        "heavy_lft": 0,
+        "heavy_rgt": 0,
+        "car_lft": 0,
+        "car_rgt": 0,
+        "bike_lft": 0,
+        "bike_rgt": 0,
+        "pedestrian_lft": 0,
+        "pedestrian_rgt": 0,
+        "night_lft": 1,
+        "night_rgt": 0,
+        "uptime_avg": 0.9993171296125
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "totals": {
+        "hours": 9,
+        "heavy": 0,
+        "car": 0,
+        "bike": 0,
+        "pedestrian": 0,
+        "night": 2,
         "heavy_lft": 0,
         "heavy_rgt": 0,
         "car_lft": 0,
@@ -108,10 +130,10 @@
         "pedestrian_lft": 0,
         "pedestrian_rgt": 0,
         "night_lft": 0,
-        "night_rgt": 0,
-        "uptime_avg": 0.99949999998
+        "night_rgt": 2,
+        "uptime_avg": 0.9993518518333333
       }
     }
   ],
-  "lastUpdated": "2026-12-05T10:17:47.546Z"
+  "lastUpdated": "2026-12-06T09:58:21.375Z"
 }
