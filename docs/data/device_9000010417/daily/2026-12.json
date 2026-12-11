@@ -159,23 +159,23 @@
     {
       "date": "2026-12-08",
       "totals": {
-        "hours": 24,
-        "heavy": 3,
+        "hours": 6,
+        "heavy": 0,
         "car": 0,
         "bike": 0,
         "pedestrian": 0,
-        "night": 1,
+        "night": 0,
         "heavy_lft": 0,
-        "heavy_rgt": 3,
+        "heavy_rgt": 0,
         "car_lft": 0,
         "car_rgt": 0,
         "bike_lft": 0,
         "bike_rgt": 0,
         "pedestrian_lft": 0,
         "pedestrian_rgt": 0,
-        "night_lft": 1,
+        "night_lft": 0,
         "night_rgt": 0,
-        "uptime_avg": 0.9991550925708336
+        "uptime_avg": 0.9994444444166666
       }
     },
     {
@@ -203,7 +203,7 @@
     {
       "date": "2026-12-10",
       "totals": {
-        "hours": 16,
+        "hours": 18,
         "heavy": 3,
         "car": 0,
         "bike": 0,
@@ -219,9 +219,9 @@
         "pedestrian_rgt": 0,
         "night_lft": 1,
         "night_rgt": 1,
-        "uptime_avg": 0.99937499998125
+        "uptime_avg": 0.9716049382555555
       }
     }
   ],
-  "lastUpdated": "2026-12-10T16:27:30.744Z"
+  "lastUpdated": "2026-12-11T17:43:43.129Z"
 }
