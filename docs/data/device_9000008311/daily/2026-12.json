@@ -176,20 +176,20 @@
     {
       "date": "2026-12-10",
       "totals": {
-        "hours": 24,
-        "heavy": 173.5390613967,
-        "car": 648.217713515,
-        "bike": 345.73088877419997,
-        "pedestrian": 28.243623726,
-        "heavy_lft": 125.6895247925,
-        "heavy_rgt": 47.8495366041,
-        "car_lft": 499.5870776112,
-        "car_rgt": 148.63063590379997,
-        "bike_lft": 322.8086566502,
-        "bike_rgt": 22.922232124,
-        "pedestrian_lft": 25.596473305499998,
-        "pedestrian_rgt": 2.6471504204,
-        "uptime_avg": 0.24293981481250002
+        "hours": 8,
+        "heavy": 0,
+        "car": 0,
+        "bike": 0,
+        "pedestrian": 0,
+        "heavy_lft": 0,
+        "heavy_rgt": 0,
+        "car_lft": 0,
+        "car_rgt": 0,
+        "bike_lft": 0,
+        "bike_rgt": 0,
+        "pedestrian_lft": 0,
+        "pedestrian_rgt": 0,
+        "uptime_avg": 0
       }
     },
     {
@@ -214,7 +214,7 @@
     {
       "date": "2026-12-12",
       "totals": {
-        "hours": 16,
+        "hours": 24,
         "heavy": 126.8439442011,
         "car": 852.2120948244,
         "bike": 836.8954212043001,
@@ -227,9 +227,28 @@
         "bike_rgt": 182.1952730277,
         "pedestrian_lft": 34.1025195761,
         "pedestrian_rgt": 19.971892217,
-        "uptime_avg": 0.39715277778125
+        "uptime_avg": 0.26476851852083333
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "totals": {
+        "hours": 15,
+        "heavy": 43.663729264,
+        "car": 310.5412039846,
+        "bike": 153.83685302290002,
+        "pedestrian": 21.6098726569,
+        "heavy_lft": 25.429018618,
+        "heavy_rgt": 18.234710646099998,
+        "car_lft": 191.8948868523,
+        "car_rgt": 118.64631713220001,
+        "bike_lft": 108.233502233,
+        "bike_rgt": 45.60335079,
+        "pedestrian_lft": 12.653912055700001,
+        "pedestrian_rgt": 8.9559606012,
+        "uptime_avg": 0.3985
       }
     }
   ],
-  "lastUpdated": "2026-12-12T16:36:04.819Z"
+  "lastUpdated": "2026-12-13T15:38:37.304Z"
 }
