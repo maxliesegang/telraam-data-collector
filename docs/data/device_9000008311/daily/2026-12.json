@@ -328,20 +328,20 @@
     {
       "date": "2026-12-18",
       "totals": {
-        "hours": 24,
-        "heavy": 174.5901777807,
-        "car": 1275.0057442793,
-        "bike": 914.0298243686,
-        "pedestrian": 50.927017536,
-        "heavy_lft": 79.8803880526,
-        "heavy_rgt": 94.70978972819998,
-        "car_lft": 626.8116092424,
-        "car_rgt": 648.1941350367,
-        "bike_lft": 744.2500808558001,
-        "bike_rgt": 169.7797435129,
-        "pedestrian_lft": 48.2596424965,
-        "pedestrian_rgt": 2.6673750395,
-        "uptime_avg": 0.25974537037083334
+        "hours": 15,
+        "heavy": 142.3639206579,
+        "car": 1033.1132635397,
+        "bike": 785.8814969939,
+        "pedestrian": 37.9815635262,
+        "heavy_lft": 68.5553209397,
+        "heavy_rgt": 73.80859971819999,
+        "car_lft": 508.92230047600003,
+        "car_rgt": 524.1909630635,
+        "bike_lft": 639.0033075592,
+        "bike_rgt": 146.8781894348,
+        "pedestrian_lft": 37.9815635262,
+        "pedestrian_rgt": 0,
+        "uptime_avg": 0.3429074074066667
       }
     },
     {
@@ -366,22 +366,41 @@
     {
       "date": "2026-12-20",
       "totals": {
-        "hours": 7,
-        "heavy": 0,
-        "car": 0,
-        "bike": 0,
-        "pedestrian": 0,
-        "heavy_lft": 0,
-        "heavy_rgt": 0,
-        "car_lft": 0,
-        "car_rgt": 0,
-        "bike_lft": 0,
-        "bike_rgt": 0,
-        "pedestrian_lft": 0,
+        "hours": 24,
+        "heavy": 26.9004071785,
+        "car": 375.42526521729997,
+        "bike": 114.73808773119998,
+        "pedestrian": 1.2893982808,
+        "heavy_lft": 9.4387093555,
+        "heavy_rgt": 17.461697823,
+        "car_lft": 252.3396768571,
+        "car_rgt": 123.0855883606,
+        "bike_lft": 108.99116550149998,
+        "bike_rgt": 5.7469222296,
+        "pedestrian_lft": 1.2893982808,
         "pedestrian_rgt": 0,
-        "uptime_avg": 0
+        "uptime_avg": 0.2603587962916667
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "totals": {
+        "hours": 8,
+        "heavy": 22.7153518246,
+        "car": 66.3790329994,
+        "bike": 16.7162652817,
+        "pedestrian": 6.5109672304,
+        "heavy_lft": 11.4281241382,
+        "heavy_rgt": 11.2872276864,
+        "car_lft": 31.8981811288,
+        "car_rgt": 34.4808518706,
+        "bike_lft": 12.7918466771,
+        "bike_rgt": 3.9244186047,
+        "pedestrian_lft": 2.6162790698,
+        "pedestrian_rgt": 3.8946881607,
+        "uptime_avg": 0.0748611111125
       }
     }
   ],
-  "lastUpdated": "2026-12-20T07:40:55.558Z"
+  "lastUpdated": "2026-12-21T08:29:34.276Z"
 }
