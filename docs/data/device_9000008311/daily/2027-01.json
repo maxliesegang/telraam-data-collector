@@ -1,0 +1,26 @@
+{
+  "device_id": "9000008311",
+  "month": "2027-01",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "totals": {
+        "hours": 9,
+        "heavy": 1.6901408451,
+        "car": 18.3545296148,
+        "bike": 2.49330916,
+        "pedestrian": 0,
+        "heavy_lft": 0,
+        "heavy_rgt": 1.6901408451,
+        "car_lft": 2.9347189123,
+        "car_rgt": 15.4198107024,
+        "bike_lft": 2.49330916,
+        "bike_rgt": 0,
+        "pedestrian_lft": 0,
+        "pedestrian_rgt": 0,
+        "uptime_avg": 0.13518518517777778
+      }
+    }
+  ],
+  "lastUpdated": "2027-01-01T09:23:43.299Z"
+}
