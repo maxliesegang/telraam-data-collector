@@ -5,22 +5,41 @@
     {
       "date": "2027-01-01",
       "totals": {
-        "hours": 9,
-        "heavy": 1.6901408451,
-        "car": 18.3545296148,
-        "bike": 2.49330916,
+        "hours": 24,
+        "heavy": 49.9434046647,
+        "car": 236.79707655700003,
+        "bike": 127.90562831650001,
+        "pedestrian": 7.7234203612000005,
+        "heavy_lft": 12.7056746455,
+        "heavy_rgt": 37.2377300194,
+        "car_lft": 88.92324228769999,
+        "car_rgt": 147.8738342691,
+        "bike_lft": 73.304623184,
+        "bike_rgt": 54.6010051325,
+        "pedestrian_lft": 5.1501419092,
+        "pedestrian_rgt": 2.5732784520000003,
+        "uptime_avg": 0.2357986111125
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "totals": {
+        "hours": 8,
+        "heavy": 0,
+        "car": 24.4041713935,
+        "bike": 12.2447555663,
         "pedestrian": 0,
         "heavy_lft": 0,
-        "heavy_rgt": 1.6901408451,
-        "car_lft": 2.9347189123,
-        "car_rgt": 15.4198107024,
-        "bike_lft": 2.49330916,
-        "bike_rgt": 0,
+        "heavy_rgt": 0,
+        "car_lft": 5.2630540216,
+        "car_rgt": 19.1411173719,
+        "bike_lft": 6.7679154188,
+        "bike_rgt": 5.4768401475,
         "pedestrian_lft": 0,
         "pedestrian_rgt": 0,
-        "uptime_avg": 0.13518518517777778
+        "uptime_avg": 0.0714583333375
       }
     }
   ],
-  "lastUpdated": "2027-01-01T09:23:43.299Z"
+  "lastUpdated": "2027-01-02T08:50:48.703Z"
 }
